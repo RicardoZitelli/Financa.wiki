@@ -8,7 +8,7 @@ On the next page (Start Here), you can find instructions for running the project
 Este sistema foi criado com o propósito de gerenciar uma carteria de investimentos.
 Sendo possível cadastrar corretoras, empresas, buscar valor das ações através da API do Yahoo e no final gerar relatórios em tabelas e gráficos com o CanvasJS.com.
 
-Na página ao lado (Start Here), poderá encontrar instruções para executar o projet em sua máquina.
+Na página ao lado (Start Here), poderá encontrar instruções para executar o projeto em sua máquina.
 
 ![image](https://user-images.githubusercontent.com/58542365/162636343-45d7afe2-8e4a-4d18-ae30-92837afd71f6.png)
 

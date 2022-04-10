@@ -1,3 +1,15 @@
+This system was created with the purpose of managing an investment portfolio.
+It is possible to register brokers, companies, search for stock value through the Yahoo API and in the end generate reports in tables and graphs with CanvasJS.com.
+
+On the next page (Start Here), you can find instructions for running the project on your machine.
+
+***
+
+Este sistema foi criado com o propósito de gerenciar uma carteria de investimentos.
+Sendo possível cadastrar corretoras, empresas, buscar valor das ações através da API do Yahoo e no final gerar relatórios em tabelas e gráficos com o CanvasJS.com.
+
+Na página ao lado (Start Here), poderá encontrar instruções para executar o projet em sua máquina.
+
 ![image](https://user-images.githubusercontent.com/58542365/162636343-45d7afe2-8e4a-4d18-ae30-92837afd71f6.png)
 
 ![image](https://user-images.githubusercontent.com/58542365/162636358-0068105d-ca9b-49c5-bd79-be5969559dd9.png)
